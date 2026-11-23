@@ -1,57 +1,6 @@
 /* 자동 생성 파일 — 직접 수정 금지 (scripts/update_events.py가 갱신) */
 window.SKEVENTS_AUTO = [
  {
-  "s": "2026-06-04",
-  "e": "2026-12-31",
-  "region": "seoul",
-  "vi": {
-   "t": "[Triển lãm] 팔색찬란 - K로 가득한 지역",
-   "place": "청와대 사랑채 1층 · 종로구",
-   "d": "🤖 Miễn phí · Triển lãm · Đối tượng: 내외국인 남녀노소 누구나 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
-  },
-  "ko": {
-   "t": "팔색찬란 - K로 가득한 지역",
-   "place": "청와대 사랑채 1층 · 종로구",
-   "d": "🤖 무료 · 전시/미술 · 대상: 내외국인 남녀노소 누구나 · 상세는 공식 링크 확인."
-  },
-  "url": "https://cwdsarangchae.kr/ko/board/specialexhibition/current/detail.kto?searchNo=3598",
-  "verified": "2026-11-16"
- },
- {
-  "s": "2026-06-08",
-  "e": "2026-11-30",
-  "region": "seoul",
-  "vi": {
-   "t": "[Triển lãm] [이한열기념관] 6월 민주항쟁 39주년 기념 하반기 특별 전시 《이런 양심수》",
-   "place": "이한열기념관 3층 기획전시실 · 마포구",
-   "d": "🤖 Miễn phí · Triển lãm · Đối tượng: 누구나 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
-  },
-  "ko": {
-   "t": "[이한열기념관] 6월 민주항쟁 39주년 기념 하반기 특별 전시 《이런 양심수》",
-   "place": "이한열기념관 3층 기획전시실 · 마포구",
-   "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
-  },
-  "url": "http://www.leememorial.or.kr/?tpf=memorial/plan_view&board_code=18&code=7178",
-  "verified": "2026-11-16"
- },
- {
-  "s": "2026-06-09",
-  "e": "2026-11-19",
-  "region": "seoul",
-  "vi": {
-   "t": "[Trải nghiệm & lớp học] [한국장애인문화예술원] 이:음 예술창작 아카데미 [장애예술인 강사 양성과정]",
-   "place": "모두미술공간 세미나실 · 종로구",
-   "d": "🤖 Miễn phí · Trải nghiệm & lớp học · Đối tượng: 문화예술 분야에서 3년 이상 활동 경력과 5회 이상의 창작·발표 경험이 있는 장애예술인 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
-  },
-  "ko": {
-   "t": "[한국장애인문화예술원] 이:음 예술창작 아카데미 [장애예술인 강사 양성과정]",
-   "place": "모두미술공간 세미나실 · 종로구",
-   "d": "🤖 무료 · 교육/체험 · 대상: 문화예술 분야에서 3년 이상 활동 경력과 5회 이상의 창작·발표 경험이 있는 장애예술인 · 상세는 공식 링크 확인."
-  },
-  "url": "https://ac.ieum.or.kr/program/program.php?ptype=view&idx=650&category=3",
-  "verified": "2026-11-16"
- },
- {
   "s": "2026-06-11",
   "e": "2027-05-16",
   "region": "seoul",
@@ -66,7 +15,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1538201",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-06-15",
@@ -83,7 +32,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 교육/체험 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://sema.seoul.go.kr/kr/whatson/education/detail?acadmyEeNo=1550659",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-06-18",
@@ -100,7 +49,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://museum.seoul.go.kr/sekm/front/display/specialView.do?currentPage=1&search_query=&e_id=131&e_cd=3&locale=KO",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-06-25",
@@ -117,7 +66,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1549929",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-06-26",
@@ -134,7 +83,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://museum.seoul.go.kr/www/board/NR_boardView.do?sortName=&q_listType=THUMBNAIL&searchVal=&bbsCd=1002&endDt=&searchKey=TITLE___1002&sso=ok&regPwd=N&museumCd=&pageType=&sortOrder=&q_exhSttus=next&startDt=&currentPage=&seq=20260623170800431&ctgCd=&showSummaryYn=N",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-07-04",
@@ -151,7 +100,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://www.seoulchildrensmuseum.org/display/displayExhibition28.do",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-07-15",
@@ -168,7 +117,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 콘서트 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://www.idfac.or.kr/bbs/board.php?bo_table=notice&wr_id=445",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-07-18",
@@ -185,7 +134,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 콘서트 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://www.idfac.or.kr/bbs/board.php?bo_table=notice&wr_id=443",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-07-29",
@@ -202,24 +151,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 콘서트 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://www.idfac.or.kr/bbs/board.php?bo_table=notice&wr_id=444",
-  "verified": "2026-11-16"
- },
- {
-  "s": "2026-08-01",
-  "e": "2026-11-21",
-  "region": "seoul",
-  "vi": {
-   "t": "[Lễ hội văn hóa] [서울문화재단] 큰 즐거움이 있는 길, [대-락(樂)로]",
-   "place": "서울연극센터 1층 라운지 · 종로구",
-   "d": "🤖 Miễn phí · Lễ hội văn hóa · Đối tượng: 프로그램 별 상이 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
-  },
-  "ko": {
-   "t": "[서울문화재단] 큰 즐거움이 있는 길, [대-락(樂)로]",
-   "place": "서울연극센터 1층 라운지 · 종로구",
-   "d": "🤖 무료 · 축제-문화/예술 · 대상: 프로그램 별 상이 · 상세는 공식 링크 확인."
-  },
-  "url": "https://www.sfac.or.kr/participation/sfac_program.do?pageIndex=&eduMstSeq=37392&eduScheSeq=&mode=VIEW&mstStatus=&eduGubunSel=",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-08-03",
@@ -236,7 +168,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 교육/체험 · 대상: 청소년 15명 (예비 중1부터 고등 3학년까지) · 상세는 공식 링크 확인."
   },
   "url": "https://www.jsplib.or.kr/culture/event.asp?mode=view&lecture_seq=2363&listname=normal",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-08-07",
@@ -253,7 +185,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 교육/체험 · 대상: 성인 · 상세는 공식 링크 확인."
   },
   "url": "https://blog.naver.com/woori-library/224359597417",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-08-07",
@@ -270,7 +202,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 교육/체험 · 대상: 경력 5년 이하의 극작가 · 상세는 공식 링크 확인."
   },
   "url": "https://www.sfac.or.kr/participation/sfac_program.do?pageIndex=&eduMstSeq=37288&eduScheSeq=&mode=VIEW&mstStatus=&eduGubunSel=",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-08-11",
@@ -287,7 +219,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 교육/체험 · 대상: 유아, 아동·청소년, 성인 누구나 *프로그램 별 상이 · 상세는 공식 링크 확인."
   },
   "url": "https://www.sfac.or.kr/opensquare/notice/notice_list.do?cbIdx=955&bcIdx=138515&type=",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-08-25",
@@ -304,7 +236,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 교육/체험 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://botanicpark.seoul.go.kr/front/lookaround/exhibit_view31.do",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-08-26",
@@ -321,7 +253,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 교육/체험 · 대상: 어린이(지역아동센터 및 초등돌봄교실) · 상세는 공식 링크 확인."
   },
   "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260707150755426291",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-08-27",
@@ -338,7 +270,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 교육/체험 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://sema.seoul.go.kr/kr/whatson/event/detail?evtNo=1583169",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-08-27",
@@ -355,7 +287,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1576838",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-08-28",
@@ -372,24 +304,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://science.seoul.go.kr/RAIM/bbsctt/view.do?bbscttSn=2608280001&key=2304100032",
-  "verified": "2026-11-16"
- },
- {
-  "s": "2026-08-28",
-  "e": "2026-11-20",
-  "region": "seoul",
-  "vi": {
-   "t": "[Trải nghiệm & lớp học] [서울역사편찬원] 지도로 그린 땅, 사람이 만든 서울",
-   "place": "서울역사편찬원 강의실 · 송파구",
-   "d": "🤖 Miễn phí · Trải nghiệm & lớp học · Đối tượng: 서울시민 누구나 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
-  },
-  "ko": {
-   "t": "[서울역사편찬원] 지도로 그린 땅, 사람이 만든 서울",
-   "place": "서울역사편찬원 강의실 · 송파구",
-   "d": "🤖 무료 · 교육/체험 · 대상: 서울시민 누구나 · 상세는 공식 링크 확인."
-  },
-  "url": "https://history.seoul.go.kr/bbsctt/view.do?bbscttSn=2607200001&sc_bbsctt_field_sn=0009&key=2210200018&sc_custom1=apply&pageIndex=1&orderBy=bbscttOrdr+desc&sc_cate=&sc_bbsctt_adit_iem_cn=&sc=&sw=",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-08-29",
@@ -406,7 +321,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 축제-문화/예술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://artinseoul.kr/",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-09-01",
@@ -423,7 +338,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 시민 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://artbookbogo.kr/seoul/menu/10024/program/30009/cultureDetail.do?currentPageNo=2&cultureIdx=26785&searchCultureTypeCd=ALL&searchOperStatusCd=ALL",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-09-01",
@@ -440,7 +355,24 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://www.instagram.com/p/Dch53fkgeBD/",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
+ },
+ {
+  "s": "2026-09-01",
+  "e": "2026-11-30",
+  "region": "seoul",
+  "vi": {
+   "t": "[Triển lãm] 2026 해치마당 미디어월 세 번째 전시 [순간의 흔적]",
+   "place": "해치마당 미디어월(지하철 5호선 광화문역 9번출구 경사로) · 종로구",
+   "d": "🤖 Miễn phí · Triển lãm · Đối tượng: 누구나 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
+  },
+  "ko": {
+   "t": "2026 해치마당 미디어월 세 번째 전시 [순간의 흔적]",
+   "place": "해치마당 미디어월(지하철 5호선 광화문역 9번출구 경사로) · 종로구",
+   "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
+  },
+  "url": "https://news.seoul.go.kr/culture/archives/534029?listPage=1",
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-09-02",
@@ -457,7 +389,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://www.jnfac.or.kr/art/show/view/16602",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-09-02",
@@ -474,7 +406,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://science.seoul.go.kr/RAIM/bbsctt/view.do?menuTy=&bbscttSn=2608300002&sc_bbsctt_field_sn=0009&sc_bbsctt_adit_iem_cn=&key=2304100032&sc_custom1=&pageIndex=1&orderBy=bbscttOrdr+desc&sc=&sw=",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-09-03",
@@ -491,7 +423,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 교육/체험 · 대상: 초등학생 어린이 동반가족(보호자 1명 이상 동반 필수) · 상세는 공식 링크 확인."
   },
   "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260918081141931556",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-09-08",
@@ -508,7 +440,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://artbookbogo.kr/seoul/menu/10045/program/30009/cultureDetail.do?currentPageNo=1&cultureIdx=26940",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-09-10",
@@ -525,41 +457,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "http://www.spacec.co.kr/gallery/gallery2",
-  "verified": "2026-11-16"
- },
- {
-  "s": "2026-09-11",
-  "e": "2026-11-22",
-  "region": "seoul",
-  "vi": {
-   "t": "[Triển lãm] [서울대학교 미술관] 일상의 이미지, 어떻게 말을 거는가",
-   "place": "서울대학교미술관 2-3층 · 관악구",
-   "d": "🤖 Miễn phí · Triển lãm · Đối tượng: 전체 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
-  },
-  "ko": {
-   "t": "[서울대학교 미술관] 일상의 이미지, 어떻게 말을 거는가",
-   "place": "서울대학교미술관 2-3층 · 관악구",
-   "d": "🤖 무료 · 전시/미술 · 대상: 전체 · 상세는 공식 링크 확인."
-  },
-  "url": "http://www.snumoa.org/exhibitions_view.php?exh_id=195",
-  "verified": "2026-11-16"
- },
- {
-  "s": "2026-09-12",
-  "e": "2026-12-05",
-  "region": "seoul",
-  "vi": {
-   "t": "[Trải nghiệm & lớp học] [한성백제박물관] 2026년 하반기 주말가족교육 [찾아라! 백제 왕성 속 비밀들]",
-   "place": "한성백제박물관 박물관 교육실 · 송파구",
-   "d": "🤖 Miễn phí · Trải nghiệm & lớp học · Đối tượng: 초등학생 동반 가족 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
-  },
-  "ko": {
-   "t": "[한성백제박물관] 2026년 하반기 주말가족교육 [찾아라! 백제 왕성 속 비밀들]",
-   "place": "한성백제박물관 박물관 교육실 · 송파구",
-   "d": "🤖 무료 · 교육/체험 · 대상: 초등학생 동반 가족 · 상세는 공식 링크 확인."
-  },
-  "url": "https://baekjemuseum.seoul.go.kr/module/index.jsp?boardid=a&code=ED&mmode=content&mpid=SBM0402000000&pid=23515",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-09-12",
@@ -576,7 +474,24 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 교육/체험 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260917191614866382",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
+ },
+ {
+  "s": "2026-09-12",
+  "e": "2026-12-05",
+  "region": "seoul",
+  "vi": {
+   "t": "[Trải nghiệm & lớp học] [한성백제박물관] 2026년 하반기 주말가족교육 [찾아라! 백제 왕성 속 비밀들]",
+   "place": "한성백제박물관 박물관 교육실 · 송파구",
+   "d": "🤖 Miễn phí · Trải nghiệm & lớp học · Đối tượng: 초등학생 동반 가족 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
+  },
+  "ko": {
+   "t": "[한성백제박물관] 2026년 하반기 주말가족교육 [찾아라! 백제 왕성 속 비밀들]",
+   "place": "한성백제박물관 박물관 교육실 · 송파구",
+   "d": "🤖 무료 · 교육/체험 · 대상: 초등학생 동반 가족 · 상세는 공식 링크 확인."
+  },
+  "url": "https://baekjemuseum.seoul.go.kr/module/index.jsp?boardid=a&code=ED&mmode=content&mpid=SBM0402000000&pid=23515",
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-09-17",
@@ -593,7 +508,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://kwmuseum.org/144",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-09-18",
@@ -610,7 +525,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 교육/체험 · 대상: 성인 · 상세는 공식 링크 확인."
   },
   "url": "https://sema.seoul.go.kr/kr/whatson/event/detail?evtNo=1582983",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-09-22",
@@ -627,7 +542,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://craftmuseum.seoul.go.kr/exhibit/plan/view/194",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-09-22",
@@ -644,24 +559,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 교육/체험 · 대상: 아이를 양육하시는 성인 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://www.seoulchildrensmuseum.org/news/boardView.do?id=1260&bbsCnum=100&bbs_id=all&page=",
-  "verified": "2026-11-16"
- },
- {
-  "s": "2026-09-30",
-  "e": "2026-11-18",
-  "region": "seoul",
-  "vi": {
-   "t": "[Trải nghiệm & lớp học] [한성백제박물관] 역사를 알기 쉽게 천천히 배우고 싶은 초등학생을 위한 [신비한 유물도감]",
-   "place": "한성백제박물관 교육실 · 송파구",
-   "d": "🤖 Miễn phí · Trải nghiệm & lớp học · Đối tượng: 초등생 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
-  },
-  "ko": {
-   "t": "[한성백제박물관] 역사를 알기 쉽게 천천히 배우고 싶은 초등학생을 위한 [신비한 유물도감]",
-   "place": "한성백제박물관 교육실 · 송파구",
-   "d": "🤖 무료 · 교육/체험 · 대상: 초등생 · 상세는 공식 링크 확인."
-  },
-  "url": "https://baekjemuseum.seoul.go.kr/module/index.jsp?boardid=a&code=ED&mmode=content&mpid=SBM0402000000&pid=23529",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-10-01",
@@ -678,7 +576,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 어린이 · 상세는 공식 링크 확인."
   },
   "url": "https://mplib.mapo.go.kr/sglib/PGM3028/eventDetail.do?eventSn=13448",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-10-01",
@@ -695,7 +593,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 교육/체험 · 대상: 청소년 · 상세는 공식 링크 확인."
   },
   "url": "https://docs.google.com/forms/d/e/1FAIpQLSe-Yv5k-c12JCVyLRLQVdMUow1O5LCGolKhlVMkZsvKHOsZSQ/viewform?usp=dialog",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-10-03",
@@ -712,7 +610,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 축제-문화/예술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://www.idfac.or.kr/bbs/board.php?bo_table=gallery_info&wr_id=324",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-10-06",
@@ -729,7 +627,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 교육/체험 · 대상: 36개월 미만 영아, 보호자 · 상세는 공식 링크 확인."
   },
   "url": "https://www.seoulchildrensmuseum.org/education/educationView.do?id=3003",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-10-07",
@@ -746,7 +644,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://artbookbogo.kr/seoul/menu/10045/program/30009/cultureDetail.do?currentPageNo=1&cultureIdx=28135",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-10-12",
@@ -763,24 +661,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://www.efac.or.kr/page02/sub01.php?type=view&uid=5427",
-  "verified": "2026-11-16"
- },
- {
-  "s": "2026-10-13",
-  "e": "2026-11-22",
-  "region": "seoul",
-  "vi": {
-   "t": "[Triển lãm] 서울대학교 개교 80주년 기념전 [새로운 미래]",
-   "place": "서울대학교미술관 코어라운지(B1·B2) 렉처홀(2F) · 관악구",
-   "d": "🤖 Miễn phí · Triển lãm · Đối tượng: 전체 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
-  },
-  "ko": {
-   "t": "서울대학교 개교 80주년 기념전 [새로운 미래]",
-   "place": "서울대학교미술관 코어라운지(B1·B2) 렉처홀(2F) · 관악구",
-   "d": "🤖 무료 · 전시/미술 · 대상: 전체 · 상세는 공식 링크 확인."
-  },
-  "url": "http://www.snumoa.org/exhibitions_view.php?exh_id=196",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-10-15",
@@ -797,7 +678,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://www.nowonarts.kr/channels/exhibition/programs/1073",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-10-15",
@@ -814,7 +695,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://www.sfac.or.kr/artspace/artspace/arteducation_notice.do?cbIdx=983&bcIdx=138828&type=",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-10-15",
@@ -831,7 +712,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://ggrappe.com/exhibitions/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=174912615&t=board",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-10-15",
@@ -848,7 +729,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 교육/체험 · 대상: 누구나 (성인 40명) · 상세는 공식 링크 확인."
   },
   "url": "https://www.artbookbogo.kr/seoul/menu/10024/program/30009/cultureDetail.do?currentPageNo=1&cultureIdx=27683&cultureTypeCdArr=EDUC&searchCultureTypeCd=&searchOperStatusCd=VALID",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-10-20",
@@ -865,7 +746,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://archives.seoul.go.kr/exhibitions-programs/exhibitions/5980",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-10-21",
@@ -882,7 +763,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1559068",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-10-21",
@@ -899,24 +780,24 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://craftmuseum.seoul.go.kr/exhibit/plan/view/197",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
-  "s": "2026-10-21",
-  "e": "2026-11-22",
+  "s": "2026-10-23",
+  "e": "2026-12-06",
   "region": "seoul",
   "vi": {
-   "t": "[Triển lãm] [김근태기념도서관] 10월 오픈도서관 《원추리와 깊은 별》",
-   "place": "김근태기념도서관 3층 기억곳3 · 도봉구",
+   "t": "[Triển lãm] [서울아트책보고] 기획전시 《아트북 광장》",
+   "place": "서울아트책보고 중정 광장 · 구로구",
    "d": "🤖 Miễn phí · Triển lãm · Đối tượng: 누구나 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
   },
   "ko": {
-   "t": "[김근태기념도서관] 10월 오픈도서관 《원추리와 깊은 별》",
-   "place": "김근태기념도서관 3층 기억곳3 · 도봉구",
+   "t": "[서울아트책보고] 기획전시 《아트북 광장》",
+   "place": "서울아트책보고 중정 광장 · 구로구",
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
-  "url": "https://www.instagram.com/p/DeeQUcTD4Av/",
-  "verified": "2026-11-16"
+  "url": "https://artbookbogo.kr/seoul/menu/10045/program/30009/cultureDetail.do?currentPageNo=1&cultureIdx=28394&cultureTypeCdArr=EXHB&searchCultureTypeCd=&searchOperStatusCd=VALID",
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-10-24",
@@ -933,7 +814,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://seoulismuseum.kr/",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-10-24",
@@ -950,7 +831,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 교육/체험 · 대상: 초등학교 5~6학년 · 상세는 공식 링크 확인."
   },
   "url": "https://blog.naver.com/idfac/224414896298",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-10-24",
@@ -967,7 +848,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://yongsanculture.or.kr/site/main/performance/EXHIBITION/view/232",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-10-28",
@@ -984,7 +865,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1597041",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-10-28",
@@ -1001,7 +882,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 교육/체험 · 대상: 직장인 · 상세는 공식 링크 확인."
   },
   "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261007133847859076",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
  },
  {
   "s": "2026-10-30",
@@ -1018,6 +899,125 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://amadoart.org/exhibition/%ec%a0%95%ec%a0%95%ed%99%94-%ea%b0%9c%ec%9d%b8%ec%a0%84-%e3%80%8a%ec%9c%a0%eb%a0%b9%ec%9d%b4-%ec%82%bc%ec%bc%9c%eb%b2%84%eb%a6%b0-%ed%8e%b8%ec%a7%80%eb%a5%bc-%ec%b0%be%ec%95%84%ec%84%9c-%e2%85%b1/",
-  "verified": "2026-11-16"
+  "verified": "2026-11-23"
+ },
+ {
+  "s": "2026-10-31",
+  "e": "2026-11-29",
+  "region": "seoul",
+  "vi": {
+   "t": "[Triển lãm] [노들섬] 2026 노들섬 특별기획 [노들anding]",
+   "place": "노들섬 라이브하우스 옆 (구 편의점) · 용산구",
+   "d": "🤖 Miễn phí · Triển lãm · Đối tượng: 누구나 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
+  },
+  "ko": {
+   "t": "[노들섬] 2026 노들섬 특별기획 [노들anding]",
+   "place": "노들섬 라이브하우스 옆 (구 편의점) · 용산구",
+   "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
+  },
+  "url": "https://www.sfac.or.kr/opensquare/notice/notice_list.do?bcIdx=139023",
+  "verified": "2026-11-23"
+ },
+ {
+  "s": "2026-10-31",
+  "e": "2026-11-23",
+  "region": "seoul",
+  "vi": {
+   "t": "[Lễ hội] 팝업&페스티벌 [SSE PBR FEST]",
+   "place": "동대문디자인플라자 디자인랩1층 DDP쇼룸 · 중구",
+   "d": "🤖 Miễn phí · Lễ hội · Đối tượng: 누구나 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
+  },
+  "ko": {
+   "t": "팝업&페스티벌 [SSE PBR FEST]",
+   "place": "동대문디자인플라자 디자인랩1층 DDP쇼룸 · 중구",
+   "d": "🤖 무료 · 축제-기타 · 대상: 누구나 · 상세는 공식 링크 확인."
+  },
+  "url": "https://ddpshowroom.sba.kr/menu/news/view?idx=202",
+  "verified": "2026-11-23"
+ },
+ {
+  "s": "2026-11-01",
+  "e": "2026-11-30",
+  "region": "seoul",
+  "vi": {
+   "t": "[Triển lãm] [구립증산도서관] 가족열람실 11월 북큐레이션 [같이 만나자, 우주]",
+   "place": "구립증산도서관 3층 가족열람실 · 은평구",
+   "d": "🤖 Miễn phí · Triển lãm · Đối tượng: 도서관 이용자 누구나 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
+  },
+  "ko": {
+   "t": "[구립증산도서관] 가족열람실 11월 북큐레이션 [같이 만나자, 우주]",
+   "place": "구립증산도서관 3층 가족열람실 · 은평구",
+   "d": "🤖 무료 · 전시/미술 · 대상: 도서관 이용자 누구나 · 상세는 공식 링크 확인."
+  },
+  "url": "https://www.eplib.or.kr/jslib/menu/10457/program/30028/eventLectureDetail.do?currentPageNo=1&lectureIdx=234632&manageCd=MB&searchTarget=&searchStatus=OPEN",
+  "verified": "2026-11-23"
+ },
+ {
+  "s": "2026-11-01",
+  "e": "2026-11-30",
+  "region": "seoul",
+  "vi": {
+   "t": "[Trải nghiệm & lớp học] [송파 청년아티스트센터] 예술가와 함께하는 풍납 탐구 생활 11월 프로그램",
+   "place": "송파 청년아티스트센터 1층 · 송파구",
+   "d": "🤖 Miễn phí · Trải nghiệm & lớp học · Đối tượng: 누구나 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
+  },
+  "ko": {
+   "t": "[송파 청년아티스트센터] 예술가와 함께하는 풍납 탐구 생활 11월 프로그램",
+   "place": "송파 청년아티스트센터 1층 · 송파구",
+   "d": "🤖 무료 · 교육/체험 · 대상: 누구나 · 상세는 공식 링크 확인."
+  },
+  "url": "https://litt.ly/artistcenter_songpa",
+  "verified": "2026-11-23"
+ },
+ {
+  "s": "2026-11-01",
+  "e": "2026-11-30",
+  "region": "seoul",
+  "vi": {
+   "t": "[Sự kiện] [구립증산도서관] 어린이열람실 11월 북큐레이션 [책을 읽으면 음식이 궁금해져!]",
+   "place": "구립증산도서관 3층 어린이열람실 · 은평구",
+   "d": "🤖 Miễn phí · Sự kiện · Đối tượng: 어린이열람실 이용자 누구나 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
+  },
+  "ko": {
+   "t": "[구립증산도서관] 어린이열람실 11월 북큐레이션 [책을 읽으면 음식이 궁금해져!]",
+   "place": "구립증산도서관 3층 어린이열람실 · 은평구",
+   "d": "🤖 무료 · 기타 · 대상: 어린이열람실 이용자 누구나 · 상세는 공식 링크 확인."
+  },
+  "url": "https://www.eplib.or.kr/jslib/menu/10457/program/30028/eventLectureDetail.do?currentPageNo=1&lectureIdx=234655&manageCd=MB&searchTarget=&searchStatus=OPEN",
+  "verified": "2026-11-23"
+ },
+ {
+  "s": "2026-11-01",
+  "e": "2026-11-30",
+  "region": "seoul",
+  "vi": {
+   "t": "[Sự kiện] [구립증산도서관] 2026년 11월 북인사이트 : SF",
+   "place": "구립증산도서관 종합자료실 앞 · 은평구",
+   "d": "🤖 Miễn phí · Sự kiện · Đối tượng: 누구나 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
+  },
+  "ko": {
+   "t": "[구립증산도서관] 2026년 11월 북인사이트 : SF",
+   "place": "구립증산도서관 종합자료실 앞 · 은평구",
+   "d": "🤖 무료 · 기타 · 대상: 누구나 · 상세는 공식 링크 확인."
+  },
+  "url": "https://www.eplib.or.kr/jslib/program/eventLectureDetail.do?searchStatus=OPEN&lectureIdx=234649",
+  "verified": "2026-11-23"
+ },
+ {
+  "s": "2026-11-01",
+  "e": "2026-11-30",
+  "region": "seoul",
+  "vi": {
+   "t": "[Trải nghiệm & lớp học] [마포구립서강도서관] 11월 문화프로그램 안내",
+   "place": "마포구립서강도서관 · 마포구",
+   "d": "🤖 Miễn phí · Trải nghiệm & lớp học · Đối tượng: 프로그램별 상이 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
+  },
+  "ko": {
+   "t": "[마포구립서강도서관] 11월 문화프로그램 안내",
+   "place": "마포구립서강도서관 · 마포구",
+   "d": "🤖 무료 · 교육/체험 · 대상: 프로그램별 상이 · 상세는 공식 링크 확인."
+  },
+  "url": "https://mplib.mapo.go.kr/sglib/MENU1199/PGM3028/eventDetail.do?currentPageNo=1&eventSn=13629",
+  "verified": "2026-11-23"
  }
 ];
