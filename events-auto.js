@@ -15,41 +15,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://www.seoulchildrensmuseum.org/display/displayExhibition28.do",
-  "verified": "2026-12-14"
- },
- {
-  "s": "2026-07-15",
-  "e": "2026-12-16",
-  "region": "seoul",
-  "vi": {
-   "t": "[Hòa nhạc] [동작문화재단] 2026 본동어울마당 아트홀 하반기 정기 기획공연 [본동 세레나데]",
-   "place": "본동어울마당 아트홀 · 동작구",
-   "d": "🤖 Miễn phí · Hòa nhạc · Đối tượng: 누구나 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
-  },
-  "ko": {
-   "t": "[동작문화재단] 2026 본동어울마당 아트홀 하반기 정기 기획공연 [본동 세레나데]",
-   "place": "본동어울마당 아트홀 · 동작구",
-   "d": "🤖 무료 · 콘서트 · 대상: 누구나 · 상세는 공식 링크 확인."
-  },
-  "url": "https://www.idfac.or.kr/bbs/board.php?bo_table=notice&wr_id=445",
-  "verified": "2026-12-14"
- },
- {
-  "s": "2026-08-07",
-  "e": "2026-12-18",
-  "region": "seoul",
-  "vi": {
-   "t": "[Trải nghiệm & lớp học] [우리역사문화도서관] 생활의 지혜, 기초 한문 강독 [사자소학 四字小學]",
-   "place": "우리역사문화도서관 강의실 · 강동구",
-   "d": "🤖 Miễn phí · Trải nghiệm & lớp học · Đối tượng: 성인 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
-  },
-  "ko": {
-   "t": "[우리역사문화도서관] 생활의 지혜, 기초 한문 강독 [사자소학 四字小學]",
-   "place": "우리역사문화도서관 강의실 · 강동구",
-   "d": "🤖 무료 · 교육/체험 · 대상: 성인 · 상세는 공식 링크 확인."
-  },
-  "url": "https://blog.naver.com/woori-library/224359597417",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-08-11",
@@ -66,7 +32,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 교육/체험 · 대상: 유아, 아동·청소년, 성인 누구나 *프로그램 별 상이 · 상세는 공식 링크 확인."
   },
   "url": "https://www.sfac.or.kr/opensquare/notice/notice_list.do?cbIdx=955&bcIdx=138515&type=",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-08-25",
@@ -83,7 +49,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 교육/체험 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://botanicpark.seoul.go.kr/front/lookaround/exhibit_view31.do",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-08-27",
@@ -100,7 +66,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 교육/체험 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://sema.seoul.go.kr/kr/whatson/event/detail?evtNo=1583169",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-08-27",
@@ -117,7 +83,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1576838",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-09-01",
@@ -134,7 +100,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 시민 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://artbookbogo.kr/seoul/menu/10024/program/30009/cultureDetail.do?currentPageNo=2&cultureIdx=26785&searchCultureTypeCd=ALL&searchOperStatusCd=ALL",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-09-02",
@@ -151,7 +117,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://www.jnfac.or.kr/art/show/view/16602",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-09-02",
@@ -168,7 +134,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://science.seoul.go.kr/RAIM/bbsctt/view.do?menuTy=&bbscttSn=2608300002&sc_bbsctt_field_sn=0009&sc_bbsctt_adit_iem_cn=&key=2304100032&sc_custom1=&pageIndex=1&orderBy=bbscttOrdr+desc&sc=&sw=",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-09-03",
@@ -185,41 +151,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 교육/체험 · 대상: 초등학생 어린이 동반가족(보호자 1명 이상 동반 필수) · 상세는 공식 링크 확인."
   },
   "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260918081141931556",
-  "verified": "2026-12-14"
- },
- {
-  "s": "2026-09-08",
-  "e": "2026-12-14",
-  "region": "seoul",
-  "vi": {
-   "t": "[Triển lãm] [서울아트책보고] 열람실 수장고 큐레이션 [하나의 이야기, 천의 얼굴 One Story, a Thousand Faces]",
-   "place": "서울아트책보고 아트북열람실 · 구로구",
-   "d": "🤖 Miễn phí · Triển lãm · Đối tượng: 누구나 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
-  },
-  "ko": {
-   "t": "[서울아트책보고] 열람실 수장고 큐레이션 [하나의 이야기, 천의 얼굴 One Story, a Thousand Faces]",
-   "place": "서울아트책보고 아트북열람실 · 구로구",
-   "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
-  },
-  "url": "https://artbookbogo.kr/seoul/menu/10045/program/30009/cultureDetail.do?currentPageNo=1&cultureIdx=26940",
-  "verified": "2026-12-14"
- },
- {
-  "s": "2026-09-17",
-  "e": "2026-12-19",
-  "region": "seoul",
-  "vi": {
-   "t": "[Triển lãm] 2026 가을 기획전 [아름다운 기증, 소중한 모음Ⅴ]",
-   "place": "경운박물관 1층 기획전시실 · 강남구",
-   "d": "🤖 Miễn phí · Triển lãm · Đối tượng: 누구나 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
-  },
-  "ko": {
-   "t": "2026 가을 기획전 [아름다운 기증, 소중한 모음Ⅴ]",
-   "place": "경운박물관 1층 기획전시실 · 강남구",
-   "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
-  },
-  "url": "https://kwmuseum.org/144",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-09-22",
@@ -236,7 +168,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://craftmuseum.seoul.go.kr/exhibit/plan/view/194",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-10-01",
@@ -253,7 +185,41 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 어린이 · 상세는 공식 링크 확인."
   },
   "url": "https://mplib.mapo.go.kr/sglib/PGM3028/eventDetail.do?eventSn=13448",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
+ },
+ {
+  "s": "2026-10-13",
+  "e": "2027-01-17",
+  "region": "seoul",
+  "vi": {
+   "t": "[Triển lãm] [답십리영화미디어아트센터] 2026 국립아시아문화전당재단 미디어아트 협력전시 [익숙한 세계, 낯선 감각]",
+   "place": "답십리영화미디어아트센터 1층 기획전시실·홀 · 동대문구",
+   "d": "🤖 Miễn phí · Triển lãm · Đối tượng: 누구나 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
+  },
+  "ko": {
+   "t": "[답십리영화미디어아트센터] 2026 국립아시아문화전당재단 미디어아트 협력전시 [익숙한 세계, 낯선 감각]",
+   "place": "답십리영화미디어아트센터 1층 기획전시실·홀 · 동대문구",
+   "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
+  },
+  "url": "http://ddmac.or.kr/sub04/sub01.php?type=view&uid=9610",
+  "verified": "2026-12-21"
+ },
+ {
+  "s": "2026-10-17",
+  "e": "2026-12-31",
+  "region": "seoul",
+  "vi": {
+   "t": "[Triển lãm] [종로문화재단] 2026 창신소통공작소 오픈랩 야외공예전시 [수직의 암벽, 일상의 풍경]",
+   "place": "창신소통공작소 야외 공간 (서울시 종로구 창신6가길 47) · 종로구",
+   "d": "🤖 Miễn phí · Triển lãm · Đối tượng: 누구나 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
+  },
+  "ko": {
+   "t": "[종로문화재단] 2026 창신소통공작소 오픈랩 야외공예전시 [수직의 암벽, 일상의 풍경]",
+   "place": "창신소통공작소 야외 공간 (서울시 종로구 창신6가길 47) · 종로구",
+   "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
+  },
+  "url": "https://www.jfac.or.kr/site/main/program/perf_all_list_view?pgIdx=2852",
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-10-20",
@@ -270,7 +236,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://archives.seoul.go.kr/exhibitions-programs/exhibitions/5980",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-10-21",
@@ -287,7 +253,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1559068",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-10-27",
@@ -304,24 +270,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 전 연령 · 상세는 공식 링크 확인."
   },
   "url": "https://seoulup.or.kr/display/detail.do?type=Project_Past&BBS_ID=8907",
-  "verified": "2026-12-14"
- },
- {
-  "s": "2026-10-28",
-  "e": "2026-12-20",
-  "region": "seoul",
-  "vi": {
-   "t": "[Triển lãm] [서울시립 사진미술관] 포토 디스커버리 프로젝트 《기계적 시선: 접촉하여 보기》",
-   "place": "서울시립 사진미술관 1층 로비 · 도봉구",
-   "d": "🤖 Miễn phí · Triển lãm · Đối tượng: 누구나 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
-  },
-  "ko": {
-   "t": "[서울시립 사진미술관] 포토 디스커버리 프로젝트 《기계적 시선: 접촉하여 보기》",
-   "place": "서울시립 사진미술관 1층 로비 · 도봉구",
-   "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
-  },
-  "url": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1597041",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-11-02",
@@ -338,7 +287,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 전 연령 · 상세는 공식 링크 확인."
   },
   "url": "https://seoulup.or.kr/display/detail.do?type=Project_Past&BBS_ID=8856",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-11-03",
@@ -355,7 +304,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 성인 보호자를 동반한 연나이 3~9세 어린이 · 상세는 공식 링크 확인."
   },
   "url": "https://craftmuseum.seoul.go.kr/exhibit/plan/view/199",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-11-05",
@@ -372,7 +321,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1604602",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-11-06",
@@ -389,7 +338,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://museum.seoul.go.kr/sulm/board/NR_boardList.do?bbsCd=1002",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-11-07",
@@ -406,7 +355,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://sca.seoul.go.kr/seoulhour/site/urbanArch/exhibition/exhibitPre/1329",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-11-10",
@@ -423,7 +372,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 교육/체험 · 대상: 일반인 · 상세는 공식 링크 확인."
   },
   "url": "https://baekjemuseum.seoul.go.kr/module/index.jsp?boardid=a&code=ED&mmode=content&mpid=SBM0402000000&pid=23592",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-11-11",
@@ -440,58 +389,24 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 영화 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://www.seoulfilmcenter.com/evnt/view.do?evntSn=2611090001&key=2508270012&pageIndex=1&sw=&sc_sttsCd=&sc_wDateS=&sc_wDateE=",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
-  "s": "2026-11-11",
-  "e": "2026-12-19",
+  "s": "2026-11-15",
+  "e": "2026-12-31",
   "region": "seoul",
   "vi": {
-   "t": "[Triển lãm] 호상근 개인전 [The Seat]",
-   "place": "오에이오에이 · 강남구",
-   "d": "🤖 Miễn phí · Triển lãm · Đối tượng: 누구나 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
+   "t": "[Triển lãm] [서울문화예술교육센터 은평] 춤추는 라운지 상설전시 《UFO: Unlimited bodies, Fun & Open》",
+   "place": "서울문화예술교육센터 은평 (서울특별시 은평구 수색로 322-2) · 은평구",
+   "d": "🤖 Miễn phí · Triển lãm · Đối tượng: 시민 누구나 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
   },
   "ko": {
-   "t": "호상근 개인전 [The Seat]",
-   "place": "오에이오에이 · 강남구",
-   "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
+   "t": "[서울문화예술교육센터 은평] 춤추는 라운지 상설전시 《UFO: Unlimited bodies, Fun & Open》",
+   "place": "서울문화예술교육센터 은평 (서울특별시 은평구 수색로 322-2) · 은평구",
+   "d": "🤖 무료 · 전시/미술 · 대상: 시민 누구나 · 상세는 공식 링크 확인."
   },
-  "url": "https://archivist.kr/exi?m=gov&i=1794572495",
-  "verified": "2026-12-14"
- },
- {
-  "s": "2026-11-14",
-  "e": "2026-12-19",
-  "region": "seoul",
-  "vi": {
-   "t": "[Trải nghiệm & lớp học] [성북문화예술교육센터] 2026 성북문화예술교육센터 [오늘도 예술로 겨울시즌]",
-   "place": "성북문화예술교육센터 · 성북구",
-   "d": "🤖 Miễn phí · Trải nghiệm & lớp học · Đối tượng: 누구나 (프로그램별 상이-영유아/초등/청소년,성인) · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
-  },
-  "ko": {
-   "t": "[성북문화예술교육센터] 2026 성북문화예술교육센터 [오늘도 예술로 겨울시즌]",
-   "place": "성북문화예술교육센터 · 성북구",
-   "d": "🤖 무료 · 교육/체험 · 대상: 누구나 (프로그램별 상이-영유아/초등/청소년,성인) · 상세는 공식 링크 확인."
-  },
-  "url": "https://scae.sbculture.or.kr/",
-  "verified": "2026-12-14"
- },
- {
-  "s": "2026-11-16",
-  "e": "2026-12-20",
-  "region": "seoul",
-  "vi": {
-   "t": "[Triển lãm] [B the B] 1159X FUTURE BEAUTY LAB",
-   "place": "비더비 DOWN-TOWN (서울시 중구 을지로 281, DDP마켓 지하 2층) · 중구",
-   "d": "🤖 Miễn phí · Triển lãm · Đối tượng: 누구나 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
-  },
-  "ko": {
-   "t": "[B the B] 1159X FUTURE BEAUTY LAB",
-   "place": "비더비 DOWN-TOWN (서울시 중구 을지로 281, DDP마켓 지하 2층) · 중구",
-   "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
-  },
-  "url": "https://btheb.sba.kr/sub/ongoing.php",
-  "verified": "2026-12-14"
+  "url": "https://www.sfac.or.kr/participation/sfac_program.do?pageIndex=1&eduMstSeq=38008&eduScheSeq=&mode=VIEW&mstStatus=&eduGubunSel=",
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-11-17",
@@ -508,7 +423,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://museum.seoul.go.kr/www/board/NR_boardView.do?sortName=&q_listType=THUMBNAIL&searchVal=&bbsCd=1002&endDt=&searchKey=TITLE___1002&sso=ok&regPwd=N&museumCd=&pageType=&sortOrder=&q_exhSttus=next&startDt=&currentPage=&seq=20261106093257087&ctgCd=&showSummaryYn=N",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-11-17",
@@ -525,7 +440,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://museum.seoul.go.kr/cgcm/board/NR_boardView.do?bbsCd=1002&seq=20261102161113083",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-11-17",
@@ -542,7 +457,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 어린이를 동반한 전 연령 · 상세는 공식 링크 확인."
   },
   "url": "https://baekjemuseum.seoul.go.kr/dreamvillage/board/notice/index.jsp?boardid=SDM0401000000&mmode=content&mpid=SDM0401000000&skin=notice&pid=23671&pg=1&cpage=1",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-11-17",
@@ -559,7 +474,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 시민 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://artbookbogo.kr/seoul/menu/10045/program/30009/cultureDetail.do?currentPageNo=1&cultureIdx=28757&cultureTypeCdArr=EXHB&searchCultureTypeCd=&searchOperStatusCd=VALID",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-11-20",
@@ -576,7 +491,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://www.seoul.go.kr/seoulgallery/www/bbs/view.do?key=2509020018&pstSn=881",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-11-20",
@@ -593,7 +508,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://science.seoul.go.kr/special/special/read?menuId=67&progMstId=2422",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-11-20",
@@ -610,7 +525,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 교육/체험 · 대상: 프로그램별 상이 · 상세는 공식 링크 확인."
   },
   "url": "https://blog.naver.com/exp_space_hosu/224474314422",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-11-24",
@@ -627,7 +542,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://archivist.kr/exi?m=gov&i=1795472053",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-11-25",
@@ -644,7 +559,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1607817",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-11-25",
@@ -661,7 +576,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 클래식 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://geumcheonlib.seoul.kr/geumcheonlib/uce/programDetail.do?headerId=&selfId=1090&INST_CD=INST0003&INST_GB=1&idxNo=3842",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-11-26",
@@ -678,7 +593,24 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1596752",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
+ },
+ {
+  "s": "2026-11-26",
+  "e": "2027-01-31",
+  "region": "seoul",
+  "vi": {
+   "t": "[Triển lãm] [양천문화재단] 내가 사는 이곳이 그림이었다! - 겸재 정선이 본 옛 양천",
+   "place": "양천중앙도서관 1층 현관 · 양천구",
+   "d": "🤖 Miễn phí · Triển lãm · Đối tượng: 제한없음 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
+  },
+  "ko": {
+   "t": "[양천문화재단] 내가 사는 이곳이 그림이었다! - 겸재 정선이 본 옛 양천",
+   "place": "양천중앙도서관 1층 현관 · 양천구",
+   "d": "🤖 무료 · 전시/미술 · 대상: 제한없음 · 상세는 공식 링크 확인."
+  },
+  "url": "https://yfac.kr/main/site/ticket/page3.do?proc_type=view&tidx=544",
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-11-27",
@@ -695,7 +627,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://science.seoul.go.kr/special/special/read?menuId=67&progMstId=2438",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-11-27",
@@ -712,7 +644,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 축제-자연/경관 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://www.instagram.com/p/Dfl-WZSEf9_/?img_index=2",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-11-28",
@@ -729,7 +661,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://www.artcenterlim.co.kr/programs/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=175777368&t=board",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-12-01",
@@ -746,7 +678,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://museum.seoul.go.kr/www/board/NR_boardView.do?bbsCd=1002&q_exhSttus=next&seq=20261120192459446",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-12-01",
@@ -763,7 +695,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://news.seoul.go.kr/culture/archives/535498?listPage=1",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-12-01",
@@ -780,7 +712,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://news.seoul.go.kr/culture/archives/535473",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-12-01",
@@ -797,7 +729,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://news.seoul.go.kr/culture/archives/535092",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-12-01",
@@ -814,7 +746,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 기타 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://blog.nin.earth/2026/11/Seoul%20XR%20Festival.html",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-12-01",
@@ -831,109 +763,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://www.geuntae.co.kr/Exhibit_Current/view/244",
-  "verified": "2026-12-14"
- },
- {
-  "s": "2026-12-01",
-  "e": "2026-12-31",
-  "region": "seoul",
-  "vi": {
-   "t": "[Trải nghiệm & lớp học] [마포구립서강도서관] 12월 문화프로그램",
-   "place": "마포구립서강도서관 · 마포구",
-   "d": "🤖 Miễn phí · Trải nghiệm & lớp học · Đối tượng: 프로그램별 상이 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
-  },
-  "ko": {
-   "t": "[마포구립서강도서관] 12월 문화프로그램",
-   "place": "마포구립서강도서관 · 마포구",
-   "d": "🤖 무료 · 교육/체험 · 대상: 프로그램별 상이 · 상세는 공식 링크 확인."
-  },
-  "url": "https://mplib.mapo.go.kr/sglib/MENU1199/PGM3028/eventDetail.do?currentPageNo=1&eventSn=13730",
-  "verified": "2026-12-14"
- },
- {
-  "s": "2026-12-01",
-  "e": "2026-12-31",
-  "region": "seoul",
-  "vi": {
-   "t": "[Sự kiện] [구립증산도서관] 가족열람실 12월 북큐레이션 [같이 놀자, 겨울]",
-   "place": "구립증산도서관 3층 가족열람실 · 은평구",
-   "d": "🤖 Miễn phí · Sự kiện · Đối tượng: 방문하는 이용자 누구나 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
-  },
-  "ko": {
-   "t": "[구립증산도서관] 가족열람실 12월 북큐레이션 [같이 놀자, 겨울]",
-   "place": "구립증산도서관 3층 가족열람실 · 은평구",
-   "d": "🤖 무료 · 기타 · 대상: 방문하는 이용자 누구나 · 상세는 공식 링크 확인."
-  },
-  "url": "https://www.eplib.or.kr/jslib/menu/10457/program/30028/eventLectureDetail.do?currentPageNo=1&lectureIdx=238737&manageCd=MB&searchTarget=&searchStatus=OPEN",
-  "verified": "2026-12-14"
- },
- {
-  "s": "2026-12-01",
-  "e": "2026-12-31",
-  "region": "seoul",
-  "vi": {
-   "t": "[Triển lãm] [구립증산도서관] 책 따라 걷는 도서관 - 12월 원화 전시 [크리스마스 선물]",
-   "place": "구립증산도서관 1층 로비 및 3층 어린이열람실 · 은평구",
-   "d": "🤖 Miễn phí · Triển lãm · Đối tượng: 누구나 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
-  },
-  "ko": {
-   "t": "[구립증산도서관] 책 따라 걷는 도서관 - 12월 원화 전시 [크리스마스 선물]",
-   "place": "구립증산도서관 1층 로비 및 3층 어린이열람실 · 은평구",
-   "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
-  },
-  "url": "https://www.eplib.or.kr/jslib/menu/10457/program/30028/eventLectureDetail.do?currentPageNo=1&lectureIdx=238718&manageCd=MB&searchTarget=&searchStatus=OPEN",
-  "verified": "2026-12-14"
- },
- {
-  "s": "2026-12-01",
-  "e": "2026-12-31",
-  "region": "seoul",
-  "vi": {
-   "t": "[Sự kiện] [구립증산도서관] 온라인 북큐레이션 [어른이를 위한 그림책] 12월 : 지금, 행복한가요?",
-   "place": "구립증산도서관 3층 가족열람실 · 은평구",
-   "d": "🤖 Miễn phí · Sự kiện · Đối tượng: 누구나 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
-  },
-  "ko": {
-   "t": "[구립증산도서관] 온라인 북큐레이션 [어른이를 위한 그림책] 12월 : 지금, 행복한가요?",
-   "place": "구립증산도서관 3층 가족열람실 · 은평구",
-   "d": "🤖 무료 · 기타 · 대상: 누구나 · 상세는 공식 링크 확인."
-  },
-  "url": "https://www.eplib.or.kr/jslib/menu/10457/program/30028/eventLectureDetail.do?currentPageNo=1&lectureIdx=238729&manageCd=MB&searchTarget=&searchStatus=OPEN",
-  "verified": "2026-12-14"
- },
- {
-  "s": "2026-12-01",
-  "e": "2026-12-31",
-  "region": "seoul",
-  "vi": {
-   "t": "[Lễ hội văn hóa] 2026 서울갤러리에서 만난 산타마을",
-   "place": "내 친구 서울 서울갤러리 (서울시청 지하 1·2층) · 중구",
-   "d": "🤖 Miễn phí · Lễ hội văn hóa · Đối tượng: 누구나 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
-  },
-  "ko": {
-   "t": "2026 서울갤러리에서 만난 산타마을",
-   "place": "내 친구 서울 서울갤러리 (서울시청 지하 1·2층) · 중구",
-   "d": "🤖 무료 · 축제-문화/예술 · 대상: 누구나 · 상세는 공식 링크 확인."
-  },
-  "url": "https://www.seoul.go.kr/seoulgallery/www/bbs/view.do?key=2509020018&pstSn=931",
-  "verified": "2026-12-14"
- },
- {
-  "s": "2026-12-01",
-  "e": "2026-12-31",
-  "region": "seoul",
-  "vi": {
-   "t": "[Sự kiện] [마포구립서강도서관] 12월/팟캐스트 서강도서관 피셜 73회 [소란한 속삭임]",
-   "place": "온라인 팟빵 · 마포구",
-   "d": "🤖 Miễn phí · Sự kiện · Đối tượng: 누구나 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
-  },
-  "ko": {
-   "t": "[마포구립서강도서관] 12월/팟캐스트 서강도서관 피셜 73회 [소란한 속삭임]",
-   "place": "온라인 팟빵 · 마포구",
-   "d": "🤖 무료 · 기타 · 대상: 누구나 · 상세는 공식 링크 확인."
-  },
-  "url": "https://mplib.mapo.go.kr/sglib/MENU1199/PGM3028/eventDetail.do?currentPageNo=1&eventSn=13767",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-12-01",
@@ -950,7 +780,109 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 전시/미술 · 대상: 도서관 이용자 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://www.eplib.or.kr/jslib/menu/10457/program/30028/eventLectureDetail.do?currentPageNo=1&lectureIdx=238736&manageCd=MB&searchTarget=&searchStatus=OPEN",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
+ },
+ {
+  "s": "2026-12-01",
+  "e": "2026-12-31",
+  "region": "seoul",
+  "vi": {
+   "t": "[Triển lãm] [서울문화예술교육센터 은평] 춤추는 라운지 겨울 특별 전시 《Dancing Flames : 손끝으로 추는 춤》",
+   "place": "화~일 10:00~22:00 (월요일, 공휴일 휴관) · 은평구",
+   "d": "🤖 Miễn phí · Triển lãm · Đối tượng: 시민 누구나 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
+  },
+  "ko": {
+   "t": "[서울문화예술교육센터 은평] 춤추는 라운지 겨울 특별 전시 《Dancing Flames : 손끝으로 추는 춤》",
+   "place": "화~일 10:00~22:00 (월요일, 공휴일 휴관) · 은평구",
+   "d": "🤖 무료 · 전시/미술 · 대상: 시민 누구나 · 상세는 공식 링크 확인."
+  },
+  "url": "https://www.sfac.or.kr/participation/sfac_program.do?pageIndex=1&eduMstSeq=38119&eduScheSeq=&mode=VIEW&mstStatus=&eduGubunSel=",
+  "verified": "2026-12-21"
+ },
+ {
+  "s": "2026-12-01",
+  "e": "2026-12-31",
+  "region": "seoul",
+  "vi": {
+   "t": "[Hòa nhạc] DDP 버스킹 12월 공연 일정 안내",
+   "place": "DDP 어울림광장, 팔거리 · 중구",
+   "d": "🤖 Miễn phí · Hòa nhạc · Đối tượng: 누구나 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
+  },
+  "ko": {
+   "t": "DDP 버스킹 12월 공연 일정 안내",
+   "place": "DDP 어울림광장, 팔거리 · 중구",
+   "d": "🤖 무료 · 콘서트 · 대상: 누구나 · 상세는 공식 링크 확인."
+  },
+  "url": "https://ddp.or.kr/index.html?menuno=239&siteno=2&bbsno=40&boardno=147&bbstopno=40&act=view&subno=",
+  "verified": "2026-12-21"
+ },
+ {
+  "s": "2026-12-01",
+  "e": "2026-12-31",
+  "region": "seoul",
+  "vi": {
+   "t": "[Lễ hội văn hóa] 2026 서울갤러리에서 만난 산타마을",
+   "place": "내 친구 서울 서울갤러리 (서울시청 지하 1·2층) · 중구",
+   "d": "🤖 Miễn phí · Lễ hội văn hóa · Đối tượng: 누구나 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
+  },
+  "ko": {
+   "t": "2026 서울갤러리에서 만난 산타마을",
+   "place": "내 친구 서울 서울갤러리 (서울시청 지하 1·2층) · 중구",
+   "d": "🤖 무료 · 축제-문화/예술 · 대상: 누구나 · 상세는 공식 링크 확인."
+  },
+  "url": "https://www.seoul.go.kr/seoulgallery/www/bbs/view.do?key=2509020018&pstSn=931",
+  "verified": "2026-12-21"
+ },
+ {
+  "s": "2026-12-01",
+  "e": "2026-12-31",
+  "region": "seoul",
+  "vi": {
+   "t": "[Sự kiện] [마포구립서강도서관] 12월/팟캐스트 서강도서관 피셜 73회 [소란한 속삭임]",
+   "place": "온라인 팟빵 · 마포구",
+   "d": "🤖 Miễn phí · Sự kiện · Đối tượng: 누구나 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
+  },
+  "ko": {
+   "t": "[마포구립서강도서관] 12월/팟캐스트 서강도서관 피셜 73회 [소란한 속삭임]",
+   "place": "온라인 팟빵 · 마포구",
+   "d": "🤖 무료 · 기타 · 대상: 누구나 · 상세는 공식 링크 확인."
+  },
+  "url": "https://mplib.mapo.go.kr/sglib/MENU1199/PGM3028/eventDetail.do?currentPageNo=1&eventSn=13767",
+  "verified": "2026-12-21"
+ },
+ {
+  "s": "2026-12-01",
+  "e": "2026-12-31",
+  "region": "seoul",
+  "vi": {
+   "t": "[Sự kiện] [구립증산도서관] 가족열람실 12월 북큐레이션 [같이 놀자, 겨울]",
+   "place": "구립증산도서관 3층 가족열람실 · 은평구",
+   "d": "🤖 Miễn phí · Sự kiện · Đối tượng: 방문하는 이용자 누구나 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
+  },
+  "ko": {
+   "t": "[구립증산도서관] 가족열람실 12월 북큐레이션 [같이 놀자, 겨울]",
+   "place": "구립증산도서관 3층 가족열람실 · 은평구",
+   "d": "🤖 무료 · 기타 · 대상: 방문하는 이용자 누구나 · 상세는 공식 링크 확인."
+  },
+  "url": "https://www.eplib.or.kr/jslib/menu/10457/program/30028/eventLectureDetail.do?currentPageNo=1&lectureIdx=238737&manageCd=MB&searchTarget=&searchStatus=OPEN",
+  "verified": "2026-12-21"
+ },
+ {
+  "s": "2026-12-01",
+  "e": "2026-12-31",
+  "region": "seoul",
+  "vi": {
+   "t": "[Sự kiện] [구립증산도서관] 온라인 북큐레이션 [어른이를 위한 그림책] 12월 : 지금, 행복한가요?",
+   "place": "구립증산도서관 3층 가족열람실 · 은평구",
+   "d": "🤖 Miễn phí · Sự kiện · Đối tượng: 누구나 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
+  },
+  "ko": {
+   "t": "[구립증산도서관] 온라인 북큐레이션 [어른이를 위한 그림책] 12월 : 지금, 행복한가요?",
+   "place": "구립증산도서관 3층 가족열람실 · 은평구",
+   "d": "🤖 무료 · 기타 · 대상: 누구나 · 상세는 공식 링크 확인."
+  },
+  "url": "https://www.eplib.or.kr/jslib/menu/10457/program/30028/eventLectureDetail.do?currentPageNo=1&lectureIdx=238729&manageCd=MB&searchTarget=&searchStatus=OPEN",
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-12-01",
@@ -967,24 +899,24 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 기타 · 대상: 도서관 이용자 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://www.eplib.or.kr/jslib/menu/10457/program/30028/eventLectureDetail.do?currentPageNo=1&lectureIdx=238735&manageCd=MB&searchTarget=&searchStatus=OPEN",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-12-01",
   "e": "2026-12-31",
   "region": "seoul",
   "vi": {
-   "t": "[Triển lãm] 서은혜 작가를 포함한 14인의 발달장애 작가들과 함께하는 [아프리카 미술여행]",
-   "place": "서울시 강남구 가로수길 70-3, 아트강갤러리 1층, 2층 · 강남구",
+   "t": "[Triển lãm] [구립증산도서관] 책 따라 걷는 도서관 - 12월 원화 전시 [크리스마스 선물]",
+   "place": "구립증산도서관 1층 로비 및 3층 어린이열람실 · 은평구",
    "d": "🤖 Miễn phí · Triển lãm · Đối tượng: 누구나 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
   },
   "ko": {
-   "t": "서은혜 작가를 포함한 14인의 발달장애 작가들과 함께하는 [아프리카 미술여행]",
-   "place": "서울시 강남구 가로수길 70-3, 아트강갤러리 1층, 2층 · 강남구",
+   "t": "[구립증산도서관] 책 따라 걷는 도서관 - 12월 원화 전시 [크리스마스 선물]",
+   "place": "구립증산도서관 1층 로비 및 3층 어린이열람실 · 은평구",
    "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
-  "url": "https://www.instagram.com/p/DfmIfLNygOu/",
-  "verified": "2026-12-14"
+  "url": "https://www.eplib.or.kr/jslib/menu/10457/program/30028/eventLectureDetail.do?currentPageNo=1&lectureIdx=238718&manageCd=MB&searchTarget=&searchStatus=OPEN",
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-12-01",
@@ -1001,7 +933,7 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 교육/체험 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://www.eplib.or.kr/jslib/menu/10486/program/30113/curationDetail.do?currentPageNo=1&curationIdx=238563&manageCd=MB",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
  },
  {
   "s": "2026-12-01",
@@ -1018,6 +950,74 @@ window.SKEVENTS_AUTO = [
    "d": "🤖 무료 · 기타 · 대상: 누구나 · 상세는 공식 링크 확인."
   },
   "url": "https://www.eplib.or.kr/jslib/menu/10457/program/30028/eventLectureDetail.do?currentPageNo=1&lectureIdx=238573&manageCd=MB&searchTarget=&searchStatus=OPEN",
-  "verified": "2026-12-14"
+  "verified": "2026-12-21"
+ },
+ {
+  "s": "2026-12-01",
+  "e": "2026-12-31",
+  "region": "seoul",
+  "vi": {
+   "t": "[Trải nghiệm & lớp học] [마포구립서강도서관] 12월 문화프로그램",
+   "place": "마포구립서강도서관 · 마포구",
+   "d": "🤖 Miễn phí · Trải nghiệm & lớp học · Đối tượng: 프로그램별 상이 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
+  },
+  "ko": {
+   "t": "[마포구립서강도서관] 12월 문화프로그램",
+   "place": "마포구립서강도서관 · 마포구",
+   "d": "🤖 무료 · 교육/체험 · 대상: 프로그램별 상이 · 상세는 공식 링크 확인."
+  },
+  "url": "https://mplib.mapo.go.kr/sglib/MENU1199/PGM3028/eventDetail.do?currentPageNo=1&eventSn=13730",
+  "verified": "2026-12-21"
+ },
+ {
+  "s": "2026-12-01",
+  "e": "2026-12-31",
+  "region": "seoul",
+  "vi": {
+   "t": "[Triển lãm] [중랑문화재단] 12월 한평갤러리 '이달의 작가' 김보람《요구의 계보_세대를 잇는 기대》",
+   "place": "중랑아트센터 한평갤러리 · 중랑구",
+   "d": "🤖 Miễn phí · Triển lãm · Đối tượng: 누구나 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
+  },
+  "ko": {
+   "t": "[중랑문화재단] 12월 한평갤러리 '이달의 작가' 김보람《요구의 계보_세대를 잇는 기대》",
+   "place": "중랑아트센터 한평갤러리 · 중랑구",
+   "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
+  },
+  "url": "https://www.instagram.com/p/DgRlXV9EsTB/?img_index=1",
+  "verified": "2026-12-21"
+ },
+ {
+  "s": "2026-12-01",
+  "e": "2026-12-31",
+  "region": "seoul",
+  "vi": {
+   "t": "[Trải nghiệm & lớp học] [송파 청년아티스트센터] 예술가와 함께하는 풍납 탐구 생활 12월 프로그램",
+   "place": "송파 청년아티스트센터 1층 · 송파구",
+   "d": "🤖 Miễn phí · Trải nghiệm & lớp học · Đối tượng: 누구나 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
+  },
+  "ko": {
+   "t": "[송파 청년아티스트센터] 예술가와 함께하는 풍납 탐구 생활 12월 프로그램",
+   "place": "송파 청년아티스트센터 1층 · 송파구",
+   "d": "🤖 무료 · 교육/체험 · 대상: 누구나 · 상세는 공식 링크 확인."
+  },
+  "url": "https://litt.ly/artistcenter_songpa",
+  "verified": "2026-12-21"
+ },
+ {
+  "s": "2026-12-01",
+  "e": "2026-12-31",
+  "region": "seoul",
+  "vi": {
+   "t": "[Triển lãm] 서은혜 작가를 포함한 14인의 발달장애 작가들과 함께하는 [아프리카 미술여행]",
+   "place": "서울시 강남구 가로수길 70-3, 아트강갤러리 1층, 2층 · 강남구",
+   "d": "🤖 Miễn phí · Triển lãm · Đối tượng: 누구나 · Bấm link chính thức để xem chi tiết (trang tiếng Hàn — dùng nút dịch của trình duyệt nếu cần)."
+  },
+  "ko": {
+   "t": "서은혜 작가를 포함한 14인의 발달장애 작가들과 함께하는 [아프리카 미술여행]",
+   "place": "서울시 강남구 가로수길 70-3, 아트강갤러리 1층, 2층 · 강남구",
+   "d": "🤖 무료 · 전시/미술 · 대상: 누구나 · 상세는 공식 링크 확인."
+  },
+  "url": "https://www.instagram.com/p/DfmIfLNygOu/",
+  "verified": "2026-12-21"
  }
 ];
